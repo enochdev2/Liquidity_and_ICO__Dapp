@@ -31,7 +31,7 @@ Kindly follow the following Instructions to run the project in your system and i
 ```
 
 
-All you need to follow the complete project and follow the instructions which are explained in the tutorial by Daulat
+
 
 ```
 
